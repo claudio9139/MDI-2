@@ -1,0 +1,98 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\Documents\\VISUAL\\CPF6\\POO\\MDI\\Mdi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{48AB66B8-2DDC-4B0D-9E3B-DF036F1B90B2}|Mdi\\Mdi.csproj|c:\\users\\admin\\documents\\visual\\cpf6\\poo\\mdi\\mdi\\mdi\\menuusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48AB66B8-2DDC-4B0D-9E3B-DF036F1B90B2}|Mdi\\Mdi.csproj|solutionrelative:mdi\\menuusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AB66B8-2DDC-4B0D-9E3B-DF036F1B90B2}|Mdi\\Mdi.csproj|c:\\users\\admin\\documents\\visual\\cpf6\\poo\\mdi\\mdi\\mdi\\menuusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{48AB66B8-2DDC-4B0D-9E3B-DF036F1B90B2}|Mdi\\Mdi.csproj|solutionrelative:mdi\\menuusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AB66B8-2DDC-4B0D-9E3B-DF036F1B90B2}|Mdi\\Mdi.csproj|c:\\users\\admin\\documents\\visual\\cpf6\\poo\\mdi\\mdi\\mdi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{48AB66B8-2DDC-4B0D-9E3B-DF036F1B90B2}|Mdi\\Mdi.csproj|solutionrelative:mdi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AB66B8-2DDC-4B0D-9E3B-DF036F1B90B2}|Mdi\\Mdi.csproj|c:\\users\\admin\\documents\\visual\\cpf6\\poo\\mdi\\mdi\\mdi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48AB66B8-2DDC-4B0D-9E3B-DF036F1B90B2}|Mdi\\Mdi.csproj|solutionrelative:mdi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MenuUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\VISUAL\\CPF6\\POO\\MDI\\Mdi\\Mdi\\MenuUsuario.cs",
+              "RelativeDocumentMoniker": "Mdi\\MenuUsuario.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\VISUAL\\CPF6\\POO\\MDI\\Mdi\\Mdi\\MenuUsuario.cs",
+              "RelativeToolTip": "Mdi\\MenuUsuario.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAIwBUAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T02:04:18.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MenuUsuario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\VISUAL\\CPF6\\POO\\MDI\\Mdi\\Mdi\\MenuUsuario.cs",
+              "RelativeDocumentMoniker": "Mdi\\MenuUsuario.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\VISUAL\\CPF6\\POO\\MDI\\Mdi\\Mdi\\MenuUsuario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Mdi\\MenuUsuario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T01:58:26.323Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\VISUAL\\CPF6\\POO\\MDI\\Mdi\\Mdi\\Form1.cs",
+              "RelativeDocumentMoniker": "Mdi\\Form1.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\VISUAL\\CPF6\\POO\\MDI\\Mdi\\Mdi\\Form1.cs",
+              "RelativeToolTip": "Mdi\\Form1.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAjwBEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T01:57:35.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\VISUAL\\CPF6\\POO\\MDI\\Mdi\\Mdi\\Form1.cs",
+              "RelativeDocumentMoniker": "Mdi\\Form1.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\VISUAL\\CPF6\\POO\\MDI\\Mdi\\Mdi\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Mdi\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T01:57:31.583Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

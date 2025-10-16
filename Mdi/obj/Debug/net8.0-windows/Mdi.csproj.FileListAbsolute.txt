@@ -1,0 +1,17 @@
+C:\Users\admin\Documents\VISUAL\CPF6\POO\MDI\Mdi\Mdi\bin\Debug\net8.0-windows\Mdi.exe
+C:\Users\admin\Documents\VISUAL\CPF6\POO\MDI\Mdi\Mdi\bin\Debug\net8.0-windows\Mdi.deps.json
+C:\Users\admin\Documents\VISUAL\CPF6\POO\MDI\Mdi\Mdi\bin\Debug\net8.0-windows\Mdi.runtimeconfig.json
+C:\Users\admin\Documents\VISUAL\CPF6\POO\MDI\Mdi\Mdi\bin\Debug\net8.0-windows\Mdi.dll
+C:\Users\admin\Documents\VISUAL\CPF6\POO\MDI\Mdi\Mdi\bin\Debug\net8.0-windows\Mdi.pdb
+C:\Users\admin\Documents\VISUAL\CPF6\POO\MDI\Mdi\Mdi\obj\Debug\net8.0-windows\Mdi.Form1.resources
+C:\Users\admin\Documents\VISUAL\CPF6\POO\MDI\Mdi\Mdi\obj\Debug\net8.0-windows\Mdi.csproj.GenerateResource.cache
+C:\Users\admin\Documents\VISUAL\CPF6\POO\MDI\Mdi\Mdi\obj\Debug\net8.0-windows\Mdi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Documents\VISUAL\CPF6\POO\MDI\Mdi\Mdi\obj\Debug\net8.0-windows\Mdi.AssemblyInfoInputs.cache
+C:\Users\admin\Documents\VISUAL\CPF6\POO\MDI\Mdi\Mdi\obj\Debug\net8.0-windows\Mdi.AssemblyInfo.cs
+C:\Users\admin\Documents\VISUAL\CPF6\POO\MDI\Mdi\Mdi\obj\Debug\net8.0-windows\Mdi.csproj.CoreCompileInputs.cache
+C:\Users\admin\Documents\VISUAL\CPF6\POO\MDI\Mdi\Mdi\obj\Debug\net8.0-windows\Mdi.dll
+C:\Users\admin\Documents\VISUAL\CPF6\POO\MDI\Mdi\Mdi\obj\Debug\net8.0-windows\refint\Mdi.dll
+C:\Users\admin\Documents\VISUAL\CPF6\POO\MDI\Mdi\Mdi\obj\Debug\net8.0-windows\Mdi.pdb
+C:\Users\admin\Documents\VISUAL\CPF6\POO\MDI\Mdi\Mdi\obj\Debug\net8.0-windows\Mdi.genruntimeconfig.cache
+C:\Users\admin\Documents\VISUAL\CPF6\POO\MDI\Mdi\Mdi\obj\Debug\net8.0-windows\ref\Mdi.dll
+C:\Users\admin\Documents\VISUAL\CPF6\POO\MDI\Mdi\Mdi\obj\Debug\net8.0-windows\Mdi.MenuUsuario.resources
